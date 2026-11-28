@@ -168,8 +168,7 @@ window.catalogoUZ = [
       "Costo mensual estimado sin cochera: ARS 1.020.000",
       "Cochera subterránea opcional: ARS 80.000 adicionales por mes",
       "Costo mensual estimado con cochera: ARS 1.100.000",
-      "El uso del SUM tiene un cargo de limpieza y consumo proporcional de electricidad.",
-      "Los gastos pueden variar. Los totales no incluyen consumos individuales ni gastos iniciales de contratación."
+      "El uso del SUM tiene un cargo de limpieza y consumo proporcional de electricidad."
     ],
     "fotos": [
       {
