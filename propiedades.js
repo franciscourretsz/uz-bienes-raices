@@ -136,5 +136,84 @@ window.catalogoUZ = [
     ],
     "textoConsulta": "Agendar visita a la propiedad",
     "mensajeConsulta": "Hola Francisco! Vengo del sitio web de UZ y estoy interesado/a en el depto de 3 dormitorios en Vélez Sarsfield."
+  },
+  {
+    "id": "alquiler-balcones-de-vieytes-2-dormitorios",
+    "ejemplo": false,
+    "activa": true,
+    "operacion": "Alquiler",
+    "tipo": "Departamento",
+    "barrio": "Avenida",
+    "ubicacion": "Balcones de Vieytes · Vieytes 1313 · Córdoba Capital",
+    "titulo": "Departamento de 2 dormitorios en Balcones de Vieytes",
+    "precio": "ARS 800.000 / mes",
+    "monto": 800000,
+    "moneda": "ARS",
+    "caracteristicas": {
+      "cochera": false
+    },
+    "descripcion": "Departamento de 71 m² cubiertos, en primer piso y con orientación norte. Estar-comedor, cocina equipada y dos dormitorios con placares. Cuenta con un baño completo con antebaño y un segundo baño pequeño. Desocupado y disponible para visitas. El complejo ofrece seguridad las 24 horas, dos piscinas y SUM.",
+    "detalles": [
+      "71 m² cubiertos",
+      "Primer piso · orientación norte",
+      "2 dormitorios con placares",
+      "1 baño completo con antebaño y 1 baño pequeño",
+      "Cocina con muebles y artefacto de cocina instalado",
+      "Preinstalación para aire acondicionado; sin equipo",
+      "Termotanque eléctrico",
+      "Seguridad las 24 horas · dos piscinas · SUM",
+      "Alquiler mensual: ARS 800.000",
+      "Expensas aproximadas: ARS 160.000",
+      "Municipalidad, Rentas y agua: ARS 60.000",
+      "Costo mensual estimado sin cochera: ARS 1.020.000",
+      "Cochera subterránea opcional: ARS 80.000 adicionales por mes",
+      "Costo mensual estimado con cochera: ARS 1.100.000",
+      "El uso del SUM tiene un cargo de limpieza y consumo proporcional de electricidad.",
+      "Los gastos pueden variar. Los totales no incluyen consumos individuales ni gastos iniciales de contratación."
+    ],
+    "fotos": [
+      {
+        "src": "fotos/balcones-vieytes/5.jpg",
+        "alt": "Estar-comedor"
+      },
+      {
+        "src": "fotos/balcones-vieytes/4.jpg",
+        "alt": "Cocina con muebles y artefacto de cocina"
+      },
+      {
+        "src": "fotos/balcones-vieytes/7.jpg",
+        "alt": "Dormitorio con placard integrado"
+      },
+      {
+        "src": "fotos/balcones-vieytes/8.jpg",
+        "alt": "Segundo dormitorio"
+      },
+      {
+        "src": "fotos/balcones-vieytes/3.jpg",
+        "alt": "Baño principal con ducha"
+      },
+      {
+        "src": "fotos/balcones-vieytes/1.jpg",
+        "alt": "Antebaño con vanitory"
+      },
+      {
+        "src": "fotos/balcones-vieytes/2.jpg",
+        "alt": "Segundo baño"
+      },
+      {
+        "src": "fotos/balcones-vieytes/6.jpg",
+        "alt": "SUM con parrilla"
+      },
+      {
+        "src": "fotos/balcones-vieytes/10.jpg",
+        "alt": "Piscina del complejo"
+      },
+      {
+        "src": "fotos/balcones-vieytes/9.jpg",
+        "alt": "Predio y espacios comunes del complejo"
+      }
+    ],
+    "textoConsulta": "Agendar visita a la propiedad",
+    "mensajeConsulta": "Hola Francisco! Vengo del sitio web de UZ y estoy interesado/a en el depto en alquiler en Balcones de Vieytes."
   }
 ];
