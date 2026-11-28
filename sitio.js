@@ -123,3 +123,34 @@ window.addEventListener("hashchange", sincronizarFicha);
 document.querySelector("#listing-note").hidden = !catalogo.some(propiedad => propiedad.ejemplo);
 mostrarCatalogo();
 sincronizarFicha();
+
+document.addEventListener("click", evento => {
+  const enlace = evento.target.closest("a[href]");
+  if (!enlace) return;
+  const destino = new URL(enlace.href, location.href);
+  if ((destino.protocol === "https:" || destino.protocol === "http:")
+      && destino.origin !== location.origin) {
+    enlace.target = "_blank";
+    enlace.rel = "noopener noreferrer";
+  }
+}, true);
+
+function fueraDeFicha(evento) {
+  const limites = ficha.getBoundingClientRect();
+  return evento.target === ficha && (
+    evento.clientX < limites.left || evento.clientX > limites.right
+    || evento.clientY < limites.top || evento.clientY > limites.bottom
+  );
+}
+
+let inicioEnFondo = false;
+ficha.addEventListener("pointerdown", evento => {
+  inicioEnFondo = evento.button === 0 && fueraDeFicha(evento);
+});
+ficha.addEventListener("pointercancel", () => {
+  inicioEnFondo = false;
+});
+ficha.addEventListener("click", evento => {
+  if (inicioEnFondo && fueraDeFicha(evento)) ficha.close();
+  inicioEnFondo = false;
+});

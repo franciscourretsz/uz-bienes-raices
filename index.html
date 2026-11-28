@@ -13,7 +13,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=kennedy-1">
   <script src="propiedades.js?v=kennedy-1" defer></script>
-  <script src="sitio.js?v=kennedy-1" defer></script>
+  <script src="sitio.js?v=interacciones-1" defer></script>
   <script src="buscador.js?v=barrios-2" defer></script>
 </head>
 <body>
@@ -22,7 +22,7 @@
     <div class="wrap nav">
       <a class="brand" href="./" aria-label="UZ Bienes Raíces, inicio"><img src="logo.svg" alt="UZ Bienes Raíces"></a>
       <nav aria-label="Principal"><a href="#propiedades">Propiedades</a><a href="#buscador">Búsqueda guiada</a><a href="#propietarios">Propietarios</a><a href="#administracion">Administración</a><a href="#contacto">Contacto</a></nav>
-      <a class="button outline" href="https://wa.link/zlevof">WhatsApp ↗</a>
+      <a class="button outline" href="https://wa.link/zlevof" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
     </div>
   </header>
   <main id="contenido">
@@ -45,7 +45,7 @@
       </div>
       <p id="count" role="status"></p>
       <div class="cards" id="cards"></div>
-      <noscript><p>Activá JavaScript para explorar el catálogo o consultanos por <a href="https://wa.link/zlevof">WhatsApp</a>.</p></noscript>
+      <noscript><p>Activá JavaScript para explorar el catálogo o consultanos por <a href="https://wa.link/zlevof" target="_blank" rel="noopener noreferrer">WhatsApp</a>.</p></noscript>
     </section>
     <section class="wrap guided" id="buscador" aria-labelledby="guided-title">
       <div class="guided-intro">
@@ -87,7 +87,7 @@
           <label>Balcón<select name="balcon"><option value="">Me da igual</option><option value="requisito">Imprescindible</option><option value="preferencia">Deseable</option></select></label>
           <label>Jardín<select name="jardin"><option value="">Me da igual</option><option value="requisito">Imprescindible</option><option value="preferencia">Deseable</option></select></label>
         </fieldset>
-        <div class="actions"><button class="button" type="submit">Buscar coincidencias ↗</button><a class="button outline" id="guided-whatsapp" href="https://wa.link/zlevof">Enviar mi búsqueda a UZ ↗</a></div>
+        <div class="actions"><button class="button" type="submit">Buscar coincidencias ↗</button><a class="button outline" id="guided-whatsapp" href="https://wa.link/zlevof" target="_blank" rel="noopener noreferrer">Enviar mi búsqueda a UZ ↗</a></div>
       </form>
       <div class="guided-results" id="guided-results" hidden>
         <p id="guided-status" role="status"></p>
@@ -118,7 +118,7 @@
   </main>
   <footer id="contacto"><div class="wrap split">
     <div><h2>Hablemos</h2><address>Vieytes 1313, PB local 2<br>Córdoba Capital, Argentina</address><p>Francisco Urrets Zavalia · Corredor inmobiliario · MP 02.1895</p></div>
-    <div class="actions"><a class="button outline" href="https://wa.link/zlevof">WhatsApp ↗</a><a class="button outline" href="https://www.instagram.com/uzbienesraices/">Instagram ↗</a></div>
+    <div class="actions"><a class="button outline" href="https://wa.link/zlevof" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a><a class="button outline" href="https://www.instagram.com/uzbienesraices/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div>
   </div></footer>
   <dialog id="detail" aria-labelledby="detail-title"><div class="dialog-inner"><form method="dialog"><button class="button outline close">Cerrar ✕</button></form><div id="detail-content"></div></div></dialog>
 </body>
