@@ -38,12 +38,12 @@ function abrirFicha(propiedad, enlace) {
   galeria.append(...propiedad.fotos.map(imagen));
   const detalles = elemento("ul", "", "facts");
   detalles.append(...propiedad.detalles.map(dato => elemento("li", dato)));
-  const consulta = elemento("a", propiedad.ejemplo ? "Consultar por propiedades similares ↗" : "Consultar esta propiedad por WhatsApp ↗", "button");
+  const consulta = elemento("a", propiedad.textoConsulta || (propiedad.ejemplo ? "Consultar por propiedades similares ↗" : "Consultar esta propiedad por WhatsApp ↗"), "button");
   const mensaje = propiedad.ejemplo
     ? "Hola, busco una propiedad similar a la ficha de muestra «" + propiedad.titulo + "» en " + propiedad.barrio + "."
     : "Hola, quiero consultar por " + propiedad.titulo + " en " + propiedad.barrio + " (" + propiedad.id + ").";
-  consulta.href = whatsapp(mensaje);
-  contenido.replaceChildren(etiqueta, titulo, elemento("p", propiedad.barrio + " · Córdoba Capital"), galeria,
+  consulta.href = whatsapp(propiedad.mensajeConsulta || mensaje);
+  contenido.replaceChildren(etiqueta, titulo, elemento("p", propiedad.barrio + " · Córdoba Capital"), consulta.cloneNode(true), galeria,
     elemento("p", propiedad.precio, "price"), elemento("p", propiedad.descripcion), detalles, consulta);
   if (!ficha.open) ficha.showModal();
 }
