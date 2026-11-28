@@ -43,7 +43,7 @@ function abrirFicha(propiedad, enlace) {
     ? "Hola, busco una propiedad similar a la ficha de muestra «" + propiedad.titulo + "» en " + propiedad.barrio + "."
     : "Hola, quiero consultar por " + propiedad.titulo + " en " + propiedad.barrio + " (" + propiedad.id + ").";
   consulta.href = whatsapp(propiedad.mensajeConsulta || mensaje);
-  contenido.replaceChildren(etiqueta, titulo, elemento("p", propiedad.barrio + " · Córdoba Capital"), consulta.cloneNode(true), galeria,
+  contenido.replaceChildren(etiqueta, titulo, elemento("p", propiedad.ubicacion || propiedad.barrio + " · Córdoba Capital"), consulta.cloneNode(true), galeria,
     elemento("p", propiedad.precio, "price"), elemento("p", propiedad.descripcion), detalles, consulta);
   if (!ficha.open) ficha.showModal();
 }
