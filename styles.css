@@ -106,3 +106,7 @@ dialog::backdrop { background:#0a1f3dbb; }
 @media (min-width:761px) { .brand { width:156.86px; } }
 
 .gallery img { max-height:none; height:auto; object-fit:contain; }
+
+.card { position:relative; }
+.card a::after { content:""; position:absolute; inset:0; cursor:pointer; }
+.card:focus-within { outline:2px solid var(--blue); outline-offset:4px; }
