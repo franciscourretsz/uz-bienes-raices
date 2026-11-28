@@ -52,6 +52,10 @@ window.catalogoUZ = [
         "alt": "Lavadero con pileta y ventana"
       },
       {
+        "src": "fotos/kennedy/9.jpg",
+        "alt": "Baño con ducha"
+      },
+      {
         "src": "fotos/kennedy/6.jpg",
         "alt": "Dormitorio con placard empotrado"
       },
@@ -62,10 +66,6 @@ window.catalogoUZ = [
       {
         "src": "fotos/kennedy/8.jpg",
         "alt": "Placard del segundo dormitorio"
-      },
-      {
-        "src": "fotos/kennedy/9.jpg",
-        "alt": "Baño con ducha"
       }
     ],
     "textoConsulta": "Agendar visita a la propiedad",
