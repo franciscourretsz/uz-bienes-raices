@@ -14,7 +14,7 @@ window.catalogoUZ = [
     "caracteristicas": {
       "jardin": true
     },
-    "descripcion": "Casa totalmente reciclada en barrio Inaudi, Córdoba Capital. Cuenta con tres dormitorios, dos baños, living comedor, cocina, estar y jardín. ¡Impecable! Consultanos para conocer más y coordinar una visita.",
+    "descripcion": "Casa en venta en barrio Inaudi, Córdoba Capital, totalmente reciclada. Tiene 3 dormitorios, 2 baños, living comedor, cocina, estar y jardín. Escribinos para coordinar una visita.",
     "detalles": [
       "3 dormitorios",
       "2 baños",
@@ -22,8 +22,7 @@ window.catalogoUZ = [
       "Cocina",
       "Estar",
       "Jardín",
-      "Totalmente reciclada",
-      "Estado impecable"
+      "Totalmente reciclada"
     ],
     "fotos": [
       {
@@ -75,8 +74,8 @@ window.catalogoUZ = [
         "alt": "Foto 13 de la casa en barrio Inaudi"
       }
     ],
-    "textoConsulta": "Agendar visita a la propiedad",
-    "mensajeConsulta": "Hola Francisco! Vengo del sitio web de UZ y estoy interesado/a en la casa de 3 dormitorios en Inaudi, publicada en USD 148.000."
+    "textoConsulta": "Coordinar una visita",
+    "mensajeConsulta": "Hola Francisco, vi la casa de 3 dormitorios en Inaudi a USD 148.000 en la web de UZ. Quisiera consultar y coordinar una visita."
   },
   {
     "id": "departamento-2-dormitorios-kennedy",
@@ -94,9 +93,9 @@ window.catalogoUZ = [
       "balcon": false,
       "jardin": false
     },
-    "descripcion": "Departamento de 68 m² cubiertos en barrio Kennedy, Córdoba Capital, ubicado en un tercer piso por escaleras. Cuenta con living comedor, cocina comedor con lavadero, dos dormitorios con placards y un baño. Dispone de gas natural. Actualmente alquilado en ARS 450.000 mensuales, con contrato recientemente firmado.",
+    "descripcion": "Departamento en venta en barrio Kennedy, Córdoba Capital. Son 68 m² cubiertos, en un tercer piso por escalera. Tiene 2 dormitorios con placares, living comedor, cocina comedor con lavadero y un baño. Cuenta con gas natural. Está alquilado en ARS 450.000 por mes, con contrato firmado recientemente.",
     "detalles": [
-      "2 dormitorios con placards",
+      "2 dormitorios con placares",
       "1 baño",
       "68 m² cubiertos",
       "3.er piso por escaleras",
@@ -147,8 +146,8 @@ window.catalogoUZ = [
         "alt": "Placard del segundo dormitorio"
       }
     ],
-    "textoConsulta": "Agendar visita a la propiedad",
-    "mensajeConsulta": "Hola Francisco! Vengo del sitio web de UZ y estoy interesado/a en el depto en b kennedy."
+    "textoConsulta": "Coordinar una visita",
+    "mensajeConsulta": "Hola Francisco, vi el departamento de 2 dormitorios en barrio Kennedy en la web de UZ. Quisiera hacerte una consulta."
   },
   {
     "id": "departamento-3-dormitorios-velez-sarsfield-236",
@@ -167,11 +166,11 @@ window.catalogoUZ = [
       "balcon": false,
       "jardin": false
     },
-    "descripcion": "Departamento de 120 m² cubiertos en Vélez Sarsfield 236, en un sexto piso con ascensor. Cuenta con living, comedor, cocina con comedor de diario, lavadero, tres dormitorios con placards y dos baños completos. Con 40 años de antigüedad y en perfecto estado de conservación. Actualmente habitado; se entrega vacío e incluye el aire acondicionado.",
+    "descripcion": "Departamento en venta en Vélez Sarsfield 236, Centro. Está en un sexto piso con ascensor y tiene 120 m² cubiertos: living, comedor, cocina con comedor de diario, lavadero, 3 dormitorios con placares y 2 baños completos. Tiene 40 años de antigüedad y está en buen estado de conservación. Actualmente está habitado; se entrega vacío, con el aire acondicionado incluido.",
     "detalles": [
       "Vélez Sarsfield 236 · 6.º piso",
       "120 m² cubiertos",
-      "3 dormitorios con placards",
+      "3 dormitorios con placares",
       "2 baños completos",
       "Living y comedor",
       "Cocina con comedor de diario",
@@ -182,7 +181,7 @@ window.catalogoUZ = [
       "Sin cochera ni balcón",
       "Sin terraza ni espacios verdes",
       "Antigüedad: 40 años",
-      "Perfecto estado de conservación",
+      "Buen estado de conservación",
       "Expensas mensuales: ARS 180.000",
       "Actualmente habitado; se entrega vacío",
       "Documentación al día"
@@ -213,8 +212,8 @@ window.catalogoUZ = [
         "alt": "Dormitorio con ventana y piso de parquet"
       }
     ],
-    "textoConsulta": "Agendar visita a la propiedad",
-    "mensajeConsulta": "Hola Francisco! Vengo del sitio web de UZ y estoy interesado/a en el depto de 3 dormitorios en Vélez Sarsfield."
+    "textoConsulta": "Coordinar una visita",
+    "mensajeConsulta": "Hola Francisco, vi el departamento de 3 dormitorios en Vélez Sarsfield 236 en la web de UZ. Quisiera consultar y coordinar una visita."
   },
   {
     "id": "alquiler-balcones-de-vieytes-2-dormitorios",
@@ -231,7 +230,7 @@ window.catalogoUZ = [
     "caracteristicas": {
       "cochera": false
     },
-    "descripcion": "Departamento de 71 m² cubiertos, en primer piso y con orientación norte. Estar-comedor, cocina equipada y dos dormitorios con placares. Cuenta con un baño completo con antebaño y un segundo baño pequeño. Desocupado y disponible para visitas. El complejo ofrece seguridad las 24 horas, dos piscinas y SUM.",
+    "descripcion": "Departamento en alquiler en Balcones de Vieytes, en primer piso y con orientación norte. Tiene 71 m² cubiertos, estar comedor, cocina equipada y 2 dormitorios con placares. Cuenta con un baño completo con antebaño y un segundo baño pequeño. Está desocupado y se puede visitar. El complejo tiene seguridad las 24 horas, dos piletas y SUM.",
     "detalles": [
       "71 m² cubiertos",
       "Primer piso · orientación norte",
@@ -240,7 +239,7 @@ window.catalogoUZ = [
       "Cocina con muebles y artefacto de cocina instalado",
       "Preinstalación para aire acondicionado; sin equipo",
       "Termotanque eléctrico",
-      "Seguridad las 24 horas · dos piscinas · SUM",
+      "Seguridad las 24 horas · dos piletas · SUM",
       "Alquiler mensual: ARS 800.000",
       "Expensas aproximadas: ARS 160.000",
       "Municipalidad, Rentas y agua: ARS 60.000",
@@ -291,7 +290,7 @@ window.catalogoUZ = [
         "alt": "Predio y espacios comunes del complejo"
       }
     ],
-    "textoConsulta": "Agendar visita a la propiedad",
-    "mensajeConsulta": "Hola Francisco! Vengo del sitio web de UZ y estoy interesado/a en el depto en alquiler en Balcones de Vieytes."
+    "textoConsulta": "Coordinar una visita",
+    "mensajeConsulta": "Hola Francisco, vi el departamento en alquiler en Balcones de Vieytes en la web de UZ. Quisiera consultar y coordinar una visita."
   }
 ];
