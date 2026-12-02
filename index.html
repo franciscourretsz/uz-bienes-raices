@@ -12,26 +12,26 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=galeria-1">
-  <script src="propiedades.js?v=balcones-1" defer></script>
-  <script src="sitio.js?v=galeria-1" defer></script>
-  <script src="buscador.js?v=barrios-2" defer></script>
+  <script src="propiedades.js?v=textos-1" defer></script>
+  <script src="sitio.js?v=textos-1" defer></script>
+  <script src="buscador.js?v=textos-1" defer></script>
 </head>
 <body>
   <a class="skip" href="#contenido">Ir al contenido</a>
   <header class="header">
     <div class="wrap nav">
       <a class="brand" href="./" aria-label="UZ Bienes Raíces, inicio"><img src="logo.svg" alt="UZ Bienes Raíces"></a>
-      <nav aria-label="Principal"><a href="#propiedades">Propiedades</a><a href="#buscador">Búsqueda guiada</a><a href="#propietarios">Propietarios</a><a href="#administracion">Administración</a><a href="#contacto">Contacto</a></nav>
-      <a class="button outline" href="https://wa.link/zlevof" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+      <nav aria-label="Principal"><a href="#propiedades">Propiedades</a><a href="#buscador">Buscá tu propiedad</a><a href="#propietarios">Propietarios</a><a href="#administracion">Administración</a><a href="#contacto">Contacto</a></nav>
+      <a class="button outline" href="https://wa.link/zlevof" target="_blank" rel="noopener noreferrer">WhatsApp</a>
     </div>
   </header>
   <main id="contenido">
     <section class="hero">
       <div class="hero-copy">
         <p class="label">Córdoba Capital · Desde 2006</p>
-        <h1>Encontrá tu próxima propiedad.</h1>
-        <p>Casas, departamentos y terrenos en Córdoba. Te acompañamos desde la primera búsqueda hasta la firma.</p>
-        <div class="actions"><a class="button" data-operation="Venta" href="#propiedades">Comprar <span aria-hidden="true">↗</span></a><a class="button outline" data-operation="Alquiler" href="#propiedades">Alquilar <span aria-hidden="true">↗</span></a></div>
+        <h1>Propiedades en Córdoba.</h1>
+        <p>Buscá entre las propiedades en venta y alquiler. Si alguna te interesa, escribinos y coordinamos una visita.</p>
+        <div class="actions"><a class="button" data-operation="Venta" href="#propiedades">Comprar</a><a class="button outline" data-operation="Alquiler" href="#propiedades">Alquilar</a></div>
       </div>
       <figure class="hero-image"><img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&amp;fit=crop&amp;w=1600&amp;q=83" alt="Exterior de una casa contemporánea con jardín y piscina" fetchpriority="high"><figcaption>Imagen ilustrativa</figcaption></figure>
     </section>
@@ -45,12 +45,12 @@
       </div>
       <p id="count" role="status"></p>
       <div class="cards" id="cards"></div>
-      <noscript><p>Activá JavaScript para explorar el catálogo o consultanos por <a href="https://wa.link/zlevof" target="_blank" rel="noopener noreferrer">WhatsApp</a>.</p></noscript>
+      <noscript><p>Para ver las propiedades, activá JavaScript o escribinos por <a href="https://wa.link/zlevof" target="_blank" rel="noopener noreferrer">WhatsApp</a>.</p></noscript>
     </section>
     <section class="wrap guided" id="buscador" aria-labelledby="guided-title">
       <div class="guided-intro">
         <h2 id="guided-title">¿Qué estás buscando?</h2>
-        <p>Decinos tu presupuesto, las zonas que te interesan y qué tiene que tener la propiedad. Podés mandar la búsqueda a UZ por WhatsApp.</p>
+        <p>Elegí la zona, tu presupuesto y lo que necesitás. Si preferís que lo veamos juntos, mandanos tu búsqueda por WhatsApp.</p>
       </div>
       <form id="guided-form">
         <div class="guided-fields">
@@ -87,7 +87,7 @@
           <label>Balcón<select name="balcon"><option value="">Me da igual</option><option value="requisito">Imprescindible</option><option value="preferencia">Deseable</option></select></label>
           <label>Jardín<select name="jardin"><option value="">Me da igual</option><option value="requisito">Imprescindible</option><option value="preferencia">Deseable</option></select></label>
         </fieldset>
-        <div class="actions"><button class="button" type="submit">Buscar coincidencias ↗</button><a class="button outline" id="guided-whatsapp" href="https://wa.link/zlevof" target="_blank" rel="noopener noreferrer">Enviar mi búsqueda a UZ ↗</a></div>
+        <div class="actions"><button class="button" type="submit">Ver propiedades</button><a class="button outline" id="guided-whatsapp" href="https://wa.link/zlevof" target="_blank" rel="noopener noreferrer">Mandar mi búsqueda por WhatsApp</a></div>
       </form>
       <div class="guided-results" id="guided-results" hidden>
         <p id="guided-status" role="status"></p>
@@ -96,29 +96,29 @@
     </section>
     <section class="owners" id="propietarios">
       <div class="wrap split">
-        <div><p class="label">Para propietarios</p><h2>Quiero vender o alquilar mi propiedad</h2><p>Contanos qué propiedad tenés y qué querés hacer con ella. Te orientamos sobre su valor, cómo presentarla y los próximos pasos.</p></div>
+        <div><p class="label">Para propietarios</p><h2>Quiero vender o alquilar mi propiedad</h2><p>Contanos dónde está y qué características tiene. Podemos tasarla y conversar sobre el precio y las condiciones para publicarla.</p></div>
         <div class="owner-links">
-          <a data-message="Hola, quiero conversar sobre la venta de mi propiedad.">Quiero vender <span aria-hidden="true">↗</span></a>
-          <a data-message="Hola, quiero poner mi propiedad en alquiler.">Quiero poner en alquiler <span aria-hidden="true">↗</span></a>
-          <a data-message="Hola, quiero solicitar una tasación.">Quiero una tasación <span aria-hidden="true">↗</span></a>
+          <a data-message="Hola, tengo una propiedad para vender y quisiera consultar cómo trabajan.">Quiero vender</a>
+          <a data-message="Hola, quiero poner mi propiedad en alquiler.">Quiero poner en alquiler</a>
+          <a data-message="Hola, quisiera pedir una tasación de mi propiedad.">Quiero una tasación</a>
         </div>
       </div>
     </section>
     <section class="wrap services" id="administracion">
       <h2>Administración inmobiliaria</h2>
       <div class="split">
-        <article><h3>Alquileres</h3><p>Para propietarios que buscan delegar el seguimiento del contrato, los cobros y los vencimientos.</p><a data-message="Hola, quiero consultar por la administración de un alquiler.">Consultar por alquileres ↗</a></article>
-        <article><h3>Consorcios</h3><p>Para edificios que necesitan un equipo que acompañe la gestión cotidiana del consorcio.</p><a data-message="Hola, quiero consultar por la administración de un consorcio.">Consultar por consorcios ↗</a></article>
+        <article><h3>Alquileres</h3><p>Administramos contratos de alquiler y llevamos el seguimiento de cobros y vencimientos. Consultanos por la administración de tu propiedad.</p><a data-message="Hola, quiero consultar por la administración de un alquiler.">Consultar por alquileres</a></article>
+        <article><h3>Consorcios</h3><p>Nos ocupamos de la administración del consorcio. Escribinos para conversar sobre lo que necesita tu edificio.</p><a data-message="Hola, quiero consultar por la administración de un consorcio.">Consultar por consorcios</a></article>
       </div>
     </section>
     <section class="about" aria-labelledby="about-title"><div class="wrap split">
       <img src="logo.svg" alt="UZ Bienes Raíces, desde 2006" loading="lazy">
-      <div><p class="label">Una inmobiliaria familiar</p><h2 id="about-title">Te acompañamos en una decisión importante.</h2><p>Comprar, vender o alquilar cambia muchas cosas en la vida. Desde 2006 trabajamos en Córdoba para que puedas tomar esa decisión con información clara y con alguien a quien llamar durante el proceso.</p></div>
+      <div><p class="label">Una inmobiliaria familiar</p><h2 id="about-title">Somos una inmobiliaria familiar.</h2><p>Trabajamos en Córdoba desde 2006. Nos dedicamos a la venta y el alquiler de propiedades, las tasaciones y la administración de alquileres y consorcios. Si querés consultar, podés escribirnos o acercarte a la oficina en Vieytes 1313.</p></div>
     </div></section>
   </main>
   <footer id="contacto"><div class="wrap split">
-    <div><h2>Hablemos</h2><address>Vieytes 1313, PB local 2<br>Córdoba Capital, Argentina</address><p>Francisco Urrets Zavalia · Corredor inmobiliario · MP 02.1895</p></div>
-    <div class="actions"><a class="button outline" href="https://wa.link/zlevof" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a><a class="button outline" href="https://www.instagram.com/uzbienesraices/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div>
+    <div><h2>Contactanos</h2><address>Vieytes 1313, PB local 2<br>Córdoba Capital, Argentina</address><p>Francisco Urrets Zavalia · Corredor inmobiliario · MP 02.1895</p></div>
+    <div class="actions"><a class="button outline" href="https://wa.link/zlevof" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="button outline" href="https://www.instagram.com/uzbienesraices/" target="_blank" rel="noopener noreferrer">Instagram</a></div>
   </div></footer>
   <dialog id="detail" aria-labelledby="detail-title"><div class="dialog-inner"><form method="dialog"><button class="button outline close">Cerrar ✕</button></form><div id="detail-content"></div></div></dialog>
 </body>
