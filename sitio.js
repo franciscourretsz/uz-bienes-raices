@@ -108,10 +108,10 @@ function abrirFicha(propiedad, enlace) {
   const galeria = galeriaPropiedad(propiedad.fotos);
   const detalles = elemento("ul", "", "facts");
   detalles.append(...propiedad.detalles.map(dato => elemento("li", dato)));
-  const consulta = elemento("a", propiedad.textoConsulta || (propiedad.ejemplo ? "Consultar por propiedades similares ↗" : "Consultar esta propiedad por WhatsApp ↗"), "button");
+  const consulta = elemento("a", propiedad.textoConsulta || (propiedad.ejemplo ? "Consultar por propiedades similares" : "Consultar por WhatsApp"), "button");
   const mensaje = propiedad.ejemplo
     ? "Hola, busco una propiedad similar a la ficha de muestra «" + propiedad.titulo + "» en " + propiedad.barrio + "."
-    : "Hola, quiero consultar por " + propiedad.titulo + " en " + propiedad.barrio + " (" + propiedad.id + ").";
+    : "Hola, vi " + propiedad.titulo + " en " + propiedad.barrio + " en la web de UZ. Quisiera hacer una consulta.";
   consulta.href = whatsapp(propiedad.mensajeConsulta || mensaje);
   contenido.replaceChildren(etiqueta, titulo, elemento("p", propiedad.ubicacion || propiedad.barrio + " · Córdoba Capital"), consulta.cloneNode(true), galeria,
     elemento("p", propiedad.precio, "price"), elemento("p", propiedad.descripcion), detalles, consulta);
@@ -121,9 +121,9 @@ function abrirFicha(propiedad, enlace) {
 function tarjeta(propiedad) {
   const article = elemento("article", "", "card");
   const cuerpo = elemento("div", "", "card-body");
-  const enlace = elemento("a", "Ver ficha ↗");
+  const enlace = elemento("a", "Ver propiedad");
   enlace.href = "#ficha-" + propiedad.id;
-  enlace.setAttribute("aria-label", "Ver ficha de " + propiedad.titulo);
+  enlace.setAttribute("aria-label", "Ver propiedad de " + propiedad.titulo);
   enlace.addEventListener("click", evento => {
     if (evento.ctrlKey || evento.metaKey || evento.shiftKey || evento.altKey) return;
     evento.preventDefault();
@@ -149,10 +149,10 @@ function mostrarCatalogo() {
   contador.textContent = resultados.length === 1 ? "1 propiedad" : resultados.length + " propiedades";
   tarjetas.replaceChildren(...resultados.map(tarjeta));
   if (!resultados.length) {
-    const consulta = elemento("a", "Contanos qué estás buscando ↗");
+    const consulta = elemento("a", "Contanos qué estás buscando");
     consulta.href = whatsapp("Hola, estoy buscando una propiedad en Córdoba.");
     const vacio = elemento("div");
-    vacio.append(elemento("p", "No encontramos propiedades con estos filtros."), consulta);
+    vacio.append(elemento("p", "Por ahora no tenemos propiedades publicadas con esos filtros."), consulta);
     tarjetas.append(vacio);
   }
 }
