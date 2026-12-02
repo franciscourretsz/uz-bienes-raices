@@ -25,7 +25,60 @@ window.catalogoUZ = [
       "Totalmente reciclada",
       "Estado impecable"
     ],
-    "fotos": [],
+    "fotos": [
+      {
+        "src": "fotos/inaudi/1.webp",
+        "alt": "Foto 1 de la casa en barrio Inaudi"
+      },
+      {
+        "src": "fotos/inaudi/2.webp",
+        "alt": "Foto 2 de la casa en barrio Inaudi"
+      },
+      {
+        "src": "fotos/inaudi/3.webp",
+        "alt": "Foto 3 de la casa en barrio Inaudi"
+      },
+      {
+        "src": "fotos/inaudi/4.png",
+        "alt": "Foto 4 de la casa en barrio Inaudi"
+      },
+      {
+        "src": "fotos/inaudi/5.png",
+        "alt": "Foto 5 de la casa en barrio Inaudi"
+      },
+      {
+        "src": "fotos/inaudi/6.png",
+        "alt": "Foto 6 de la casa en barrio Inaudi"
+      },
+      {
+        "src": "fotos/inaudi/7.webp",
+        "alt": "Foto 7 de la casa en barrio Inaudi"
+      },
+      {
+        "src": "fotos/inaudi/8.webp",
+        "alt": "Foto 8 de la casa en barrio Inaudi"
+      },
+      {
+        "src": "fotos/inaudi/9.webp",
+        "alt": "Foto 9 de la casa en barrio Inaudi"
+      },
+      {
+        "src": "fotos/inaudi/10.webp",
+        "alt": "Foto 10 de la casa en barrio Inaudi"
+      },
+      {
+        "src": "fotos/inaudi/11.webp",
+        "alt": "Foto 11 de la casa en barrio Inaudi"
+      },
+      {
+        "src": "fotos/inaudi/12.webp",
+        "alt": "Foto 12 de la casa en barrio Inaudi"
+      },
+      {
+        "src": "fotos/inaudi/13.webp",
+        "alt": "Foto 13 de la casa en barrio Inaudi"
+      }
+    ],
     "textoConsulta": "Agendar visita a la propiedad",
     "mensajeConsulta": "Hola Francisco! Vengo del sitio web de UZ y estoy interesado/a en la casa de 3 dormitorios en Inaudi, publicada en USD 148.000."
   },
