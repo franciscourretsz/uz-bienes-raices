@@ -26,6 +26,7 @@ function imagen(foto) {
   img.src = foto.src;
   img.alt = foto.alt;
   img.loading = "lazy";
+  img.draggable = false;
   return img;
 }
 
@@ -154,3 +155,17 @@ ficha.addEventListener("click", evento => {
   if (inicioEnFondo && fueraDeFicha(evento)) ficha.close();
   inicioEnFondo = false;
 });
+
+// Disuadir el guardado casual de fotos sin bloquear el texto ni la navegación.
+const selectorFotosUZ = ".gallery img, .card img, .hero-image img";
+const estiloFotosUZ = document.createElement("style");
+estiloFotosUZ.textContent = selectorFotosUZ + " { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; -webkit-user-drag: none; }";
+document.head.append(estiloFotosUZ);
+for (const foto of document.querySelectorAll(selectorFotosUZ)) foto.draggable = false;
+for (const tipo of ["contextmenu", "dragstart", "selectstart"]) {
+  document.addEventListener(tipo, evento => {
+    if (evento.target instanceof Element && evento.target.closest(selectorFotosUZ)) {
+      evento.preventDefault();
+    }
+  }, true);
+}
