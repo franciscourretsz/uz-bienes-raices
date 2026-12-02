@@ -71,8 +71,8 @@ function mensajeBusqueda(busqueda) {
   if (busqueda.presupuesto) lineas.push("Presupuesto máximo: " + busqueda.moneda + " " + busqueda.presupuesto.toLocaleString("es-AR"));
   if (busqueda.zonas.length) lineas.push("Zonas: " + busqueda.zonas.join(", "));
   if (busqueda.requisitos.length) lineas.push("Imprescindible: " + busqueda.requisitos.map(clave => atributosBusqueda[clave]).join(", "));
-  if (busqueda.preferencias.length) lineas.push("Deseable: " + busqueda.preferencias.map(clave => atributosBusqueda[clave]).join(", "));
-  lineas.push("¿Tienen alguna opción que encaje?");
+  if (busqueda.preferencias.length) lineas.push("Si se puede, con: " + busqueda.preferencias.map(clave => atributosBusqueda[clave]).join(", "));
+  lineas.push("¿Tienen alguna propiedad con estas características?");
   return lineas.join("\n");
 }
 
@@ -113,12 +113,12 @@ buscador.addEventListener("submit", evento => {
   const total = resultados.length;
   estadoGuiado.textContent = total
     ? total + (total === 1 ? " propiedad coincide" : " propiedades coinciden") + " con tus requisitos."
-    : "No hay coincidencias confirmadas. Podés ajustar la búsqueda o mandársela a UZ.";
+    : "Por ahora no tenemos propiedades publicadas con lo que buscás. Probá con otros filtros o mandanos tu búsqueda por WhatsApp.";
   tarjetasGuiadas.replaceChildren(...resultados.map(resultado => {
     const ficha = tarjeta(resultado.propiedad);
     const cuerpo = ficha.querySelector(".card-body");
-    if (busqueda.requisitos.length) cuerpo.append(elemento("p", "Cumple los requisitos que marcaste."));
-    if (busqueda.preferencias.length) cuerpo.append(elemento("p", resultado.preferencias.length + " de " + busqueda.preferencias.length + " preferencias confirmadas."));
+    if (busqueda.requisitos.length) cuerpo.append(elemento("p", "Tiene lo que marcaste como imprescindible."));
+    if (busqueda.preferencias.length) cuerpo.append(elemento("p", "Tiene " + resultado.preferencias.length + " de las " + busqueda.preferencias.length + " características que preferís."));
     if (resultado.pendientes.length) cuerpo.append(elemento("p", "Por confirmar: " + resultado.pendientes.map(clave => atributosBusqueda[clave]).join(", ") + "."));
     return ficha;
   }));
