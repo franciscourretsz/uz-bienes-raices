@@ -31,10 +31,6 @@ window.catalogoUZ = [
         "alt": "Foto 1 de la casa en barrio Inaudi"
       },
       {
-        "src": "fotos/inaudi/2.png",
-        "alt": "Foto 2 de la casa en barrio Inaudi"
-      },
-      {
         "src": "fotos/inaudi/3.png",
         "alt": "Foto 3 de la casa en barrio Inaudi"
       },
