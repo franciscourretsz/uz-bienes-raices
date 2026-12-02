@@ -1,5 +1,35 @@
 window.catalogoUZ = [
   {
+    "id": "casa-reciclada-3-dormitorios-inaudi",
+    "ejemplo": false,
+    "activa": true,
+    "operacion": "Venta",
+    "tipo": "Casa",
+    "barrio": "Inaudi",
+    "ubicacion": "Inaudi · Córdoba Capital",
+    "titulo": "Casa totalmente reciclada de 3 dormitorios en Inaudi",
+    "precio": "USD 148.000",
+    "monto": 148000,
+    "moneda": "USD",
+    "caracteristicas": {
+      "jardin": true
+    },
+    "descripcion": "Casa totalmente reciclada en barrio Inaudi, Córdoba Capital. Cuenta con tres dormitorios, dos baños, living comedor, cocina, estar y jardín. ¡Impecable! Consultanos para conocer más y coordinar una visita.",
+    "detalles": [
+      "3 dormitorios",
+      "2 baños",
+      "Living comedor",
+      "Cocina",
+      "Estar",
+      "Jardín",
+      "Totalmente reciclada",
+      "Estado impecable"
+    ],
+    "fotos": [],
+    "textoConsulta": "Agendar visita a la propiedad",
+    "mensajeConsulta": "Hola Francisco! Vengo del sitio web de UZ y estoy interesado/a en la casa de 3 dormitorios en Inaudi, publicada en USD 148.000."
+  },
+  {
     "id": "departamento-2-dormitorios-kennedy",
     "ejemplo": false,
     "activa": true,
