@@ -1,4 +1,4 @@
-name: Verificar indexaci�n
+name: Verificar indexación
 on:
   push:
     branches: [main]
@@ -22,5 +22,5 @@ jobs:
           node scripts/build-seo.mjs
           node scripts/check-seo.mjs
           git diff --exit-code
-      - name: Revisar respuestas p�blicas tras la publicaci�n de Pages
+      - name: Revisar respuestas públicas tras la publicación de Pages
         run: node scripts/check-live.mjs

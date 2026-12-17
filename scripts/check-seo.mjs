@@ -27,7 +27,7 @@ for(const p of properties){
   const html=await read(url.slice(1)+'index.html');
   const main=html.match(/<main[\s\S]*?<\/main>/)?.[0];
   assert.ok(main?.includes('<h1>'+esc(p.titulo)+'</h1>'));
-  assert.ok(main.includes(esc(p.descripcion)),'Descripci�n sin JavaScript');
+  assert.ok(main.includes(esc(p.descripcion)),'Descripción sin JavaScript');
   assert.ok(main.includes(esc(p.precio)),'Precio sin JavaScript');
   assert.ok(html.includes('rel="canonical" href="https://uzbienesraices.com'+url+'"'));
   for(const d of p.detalles)assert.ok(main.includes('<li>'+esc(d)+'</li>'));

@@ -18,9 +18,9 @@ function tarjeta(propiedad) {
   enlace.href = "/propiedades/" + propiedad.id + "/";
   enlace.setAttribute("aria-label", "Ver propiedad de " + propiedad.titulo);
   cuerpo.append(
-    elemento("p", propiedad.operacion + (propiedad.ejemplo ? " � Ejemplo" : ""), "label"),
+    elemento("p", propiedad.operacion + (propiedad.ejemplo ? " · Ejemplo" : ""), "label"),
     elemento("h3", propiedad.titulo),
-    elemento("p", propiedad.tipo + " � " + propiedad.barrio),
+    elemento("p", propiedad.tipo + " · " + propiedad.barrio),
     elemento("p", propiedad.precio, "price"),
     enlace
   );
@@ -36,8 +36,8 @@ function mostrarCatalogo() {
   contador.textContent = resultados.length === 1 ? "1 propiedad" : resultados.length + " propiedades";
   tarjetas.replaceChildren(...resultados.map(tarjeta));
   if (!resultados.length) {
-    const consulta = elemento("a", "Contanos qu� est�s buscando");
-    consulta.href = whatsapp("Hola, estoy buscando una propiedad en C�rdoba.");
+    const consulta = elemento("a", "Contanos qué estás buscando");
+    consulta.href = whatsapp("Hola, estoy buscando una propiedad en Córdoba.");
     const vacio = elemento("div");
     vacio.append(elemento("p", "Por ahora no tenemos propiedades publicadas con esos filtros."), consulta);
     tarjetas.append(vacio);

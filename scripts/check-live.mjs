@@ -23,11 +23,11 @@ async function request(url, agent='UZ-SEO-check') {
 async function verify(){
   for(const alias of ['http://uzbienesraices.com/','https://www.uzbienesraices.com/']){
     const r=await request(alias);
-    assert.equal(r.url,origin+'/','El dominio alternativo debe redirigir al can�nico');
+    assert.equal(r.url,origin+'/','El dominio alternativo debe redirigir al canónico');
   }
   const home=await request(origin+'/');
   assert.doesNotMatch(home.html,/<meta\b[^>]*(?:noindex|content=["']none["'])/i);
-  assert.ok(home.html.includes('data-property-id='),'La versi�n p�blica a�n no tiene cat�logo HTML');
+  assert.ok(home.html.includes('data-property-id='),'La versión pública aún no tiene catálogo HTML');
   for(const id of Object.keys(pages)){
     const path='/propiedades/'+id+'/';
     assert.ok(home.html.includes('href="'+path+'"'));
