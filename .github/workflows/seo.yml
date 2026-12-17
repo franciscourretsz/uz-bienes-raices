@@ -1,0 +1,26 @@
+name: Verificar indexaci�n
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: seo-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  seo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Comprobar HTML generado
+        run: |
+          node scripts/build-seo.mjs
+          node scripts/check-seo.mjs
+          git diff --exit-code
+      - name: Revisar respuestas p�blicas tras la publicaci�n de Pages
+        run: node scripts/check-live.mjs

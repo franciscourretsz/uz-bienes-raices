@@ -1,27 +1,36 @@
-# UZ Bienes Raíces
+# UZ Bienes Ra�ces
 
-Vidriera inmobiliaria estática para GitHub Pages. Abrí `index.html` para revisar la versión local.
+Sitio est�tico publicado desde `main` en GitHub Pages, con dominio `https://uzbienesraices.com`.
 
-## Actualizar el catálogo
+## Actualizar propiedades
 
-1. Editá `propiedades.js` en GitHub con el icono del lápiz.
-2. Duplicá una ficha y usá un `id` único en minúsculas, con guiones. Completá operación, tipo, barrio, título, precio, descripción y detalles.
-3. Subí las fotos a una carpeta `fotos` y usá sus rutas relativas en `fotos` de la ficha. Agregá una descripción de cada imagen en `alt`.
-4. Para una ficha real, poné `ejemplo: false`. Para ocultar una ficha, poné `activa: false`.
-5. Guardá el cambio en la rama publicada. Cada ficha activa se puede compartir usando su enlace.
+1. Editar `propiedades.js`: usar un ID estable, operaci�n, tipo, barrio, t�tulo, precio, descripci�n, detalles y fotos reales.
+2. Completar `monto` y `moneda` con valores confirmados. En `caracteristicas`, usar `true` o `false` para cochera, balc�n y jard�n; omitir los datos pendientes.
+3. Para retirar una ficha, cambiar `activa` a `false`. Las fichas de muestra no se publican en el HTML ni en el sitemap.
+4. Ejecutar con Node 24 o superior:
 
-## Publicar la versión de revisión
+```sh
+node scripts/build-seo.mjs
+node scripts/check-seo.mjs
+```
 
-Subí los archivos a la raíz del repositorio. En Settings → Pages, elegí Deploy from a branch, rama `main` y carpeta `/(root)`.
+5. Incluir en el mismo commit el cat�logo y los archivos generados: `index.html`, `propiedades/`, `robots.txt`, `sitemap.xml` y `scripts/seo-pages.json`.
 
-Antes del lanzamiento, cargá propiedades reales, desactivá las fichas de muestra, reemplazá la imagen ilustrativa de portada, completá MP XXXX en `index.html` y confirmá los destinos de WhatsApp. Cuando esté lista para aparecer en buscadores, quitá la etiqueta `noindex`.
+Cada propiedad tiene una URL `/propiedades/<id>/` y su contenido est� en HTML desde la respuesta inicial. El filtro y la galer�a son mejoras con JavaScript. Los enlaces anteriores `/#ficha-<id>` siguen dirigiendo a la p�gina correspondiente con JavaScript.
 
-Las imágenes de muestra se sirven desde Unsplash.
+## Editar la portada y las fichas
 
+La portada se edita en `templates/index.html`; la estructura de las fichas en `templates/propiedad.html`. Despu�s se ejecuta el generador y se publican sus resultados. El generador retira solamente archivos de fichas que �l mismo haya registrado y que ya no est�n activas.
 
-## Datos para la búsqueda guiada
+## Indexaci�n y verificaci�n
 
-En cada ficha, agregá `monto` como número y `moneda` como `"ARS"` o `"USD"` cuando el precio esté confirmado. En `caracteristicas` podés completar `cochera`, `balcon` y `jardin` con `true` o `false`. Omití los valores pendientes. Una propiedad con un requisito sin confirmar no se presenta como coincidencia.
+`robots.txt` permite el rastreo y declara `https://uzbienesraices.com/sitemap.xml`. El sitemap incluye la portada y las fichas activas reales, con URLs can�nicas HTTPS. No se declaran fechas de actualizaci�n ficticias.
 
+El workflow `Verificar indexaci�n` comprueba el HTML y detecta si los archivos generados quedaron desactualizados. Luego revisa las URLs p�blicas, redirecciones, respuestas para Googlebot y encabezados `X-Robots-Tag`. Tambi�n puede ejecutarse manualmente desde Actions. Para repetir la comprobaci�n p�blica desde una computadora con acceso a Internet:
 
-La lista de zonas combina los barrios predefinidos en `index.html` con los barrios de las fichas activas. El visitante puede seleccionar todos los barrios o indicar otro.
+```sh
+node scripts/check-live.mjs
+```
+
+El hosting se mantiene en GitHub Pages, rama `main`, carpeta ra�z. Los cambios se publican con el mecanismo existente de Pages. La imagen de portada es ilustrativa, servida desde Unsplash.
+

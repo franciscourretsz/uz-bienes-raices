@@ -111,7 +111,7 @@ dialog::backdrop { background:#0a1f3dbb; }
 .card a::after { content:""; position:absolute; inset:0; cursor:pointer; }
 .card:focus-within { outline:2px solid var(--blue); outline-offset:4px; }
 
-/* Una sola foto visible por ficha, con navegación manual. */
+/* Una sola foto visible por ficha, con navegaci�n manual. */
 .photo-carousel { display:block; margin:1.25rem 0; }
 .photo-viewport {
   display:flex; align-items:center; justify-content:center;
@@ -126,3 +126,9 @@ dialog::backdrop { background:#0a1f3dbb; }
 .photo-count { flex:1; text-align:center; font-size:.9rem; font-variant-numeric:tabular-nums; white-space:nowrap; }
 .photo-carousel:focus-visible { outline:2px solid var(--blue); outline-offset:4px; }
 @media(max-width:480px) { .photo-viewport { height:clamp(220px, 45dvh, 440px); } }
+
+.property-page { padding-block:2rem 4rem; max-width:900px; }
+.property-detail h1 { font-size:clamp(2rem,4vw,3.2rem); }
+.property-detail h2 { font-size:1.75rem; margin-top:1.5rem; }
+.gallery img, .card img, .hero-image img { -webkit-touch-callout:none; -webkit-user-select:none; user-select:none; -webkit-user-drag:none; }
+
