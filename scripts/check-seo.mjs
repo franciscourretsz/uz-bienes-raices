@@ -8,6 +8,7 @@ const raw=await read('propiedades.js');
 const catalog=JSON.parse(raw.replace(/^\s*window\.catalogoUZ\s*=\s*/, '').replace(/;\s*$/, ''));
 const properties=catalog.filter(p=>p.activa&&!p.ejemplo);
 const home=await read('index.html');
+assert.ok(!home.includes('\uFFFD'),'UTF-8 de portada');
 const map=await read('sitemap.xml');
 const robots=await read('robots.txt');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -25,6 +26,7 @@ for(const p of properties){
   assert.ok(cards.includes(esc(p.precio)),'Precio en HTML: '+p.id);
   assert.ok(map.includes('<loc>https://uzbienesraices.com'+url+'</loc>'));
   const html=await read(url.slice(1)+'index.html');
+  assert.ok(!html.includes('\uFFFD'),'UTF-8 de ficha');
   const main=html.match(/<main[\s\S]*?<\/main>/)?.[0];
   assert.ok(main?.includes('<h1>'+esc(p.titulo)+'</h1>'));
   assert.ok(main.includes(esc(p.descripcion)),'Descripción sin JavaScript');

@@ -26,12 +26,14 @@ async function verify(){
     assert.equal(r.url,origin+'/','El dominio alternativo debe redirigir al canónico');
   }
   const home=await request(origin+'/');
+  assert.ok(!home.html.includes('\uFFFD'),'Codificación UTF-8 de la portada pendiente de publicación');
   assert.doesNotMatch(home.html,/<meta\b[^>]*(?:noindex|content=["']none["'])/i);
   assert.ok(home.html.includes('data-property-id='),'La versión pública aún no tiene catálogo HTML');
   for(const id of Object.keys(pages)){
     const path='/propiedades/'+id+'/';
     assert.ok(home.html.includes('href="'+path+'"'));
     const r=await request(origin+path);
+    assert.ok(!r.html.includes('\uFFFD'),'Codificación UTF-8 de la ficha pendiente de publicación');
     assert.doesNotMatch(r.html,/<meta\b[^>]*(?:noindex|content=["']none["'])/i);
     assert.ok(r.html.includes('rel="canonical" href="'+origin+path+'"'));
     assert.match(r.html,/<h1>[\s\S]+?<\/h1>/);
