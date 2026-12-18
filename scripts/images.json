@@ -1,0 +1,1100 @@
+{
+  "fotos/inaudi/1.png": {
+    "src": "/fotos/optimizadas/inaudi/1-1122w.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 58424,
+    "srcset": "/fotos/optimizadas/inaudi/1-480w.webp 480w, /fotos/optimizadas/inaudi/1-960w.webp 960w, /fotos/optimizadas/inaudi/1-1122w.webp 1122w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/inaudi/1-480w.webp",
+        "width": 480,
+        "height": 600,
+        "bytes": 16864
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/1-960w.webp",
+        "width": 960,
+        "height": 1200,
+        "bytes": 46914
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/1-1122w.webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 58424
+      }
+    ],
+    "sourceSha256": "4ced6da0aff1166e5df0ac22033b046c1b0721d7c549ce499f99e4fcf0c445aa",
+    "originalBytes": 1836784,
+    "version": 1
+  },
+  "fotos/inaudi/3.png": {
+    "src": "/fotos/optimizadas/inaudi/3-1084w.webp",
+    "width": 1084,
+    "height": 1451,
+    "bytes": 84010,
+    "srcset": "/fotos/optimizadas/inaudi/3-480w.webp 480w, /fotos/optimizadas/inaudi/3-960w.webp 960w, /fotos/optimizadas/inaudi/3-1084w.webp 1084w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/inaudi/3-480w.webp",
+        "width": 480,
+        "height": 643,
+        "bytes": 22332
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/3-960w.webp",
+        "width": 960,
+        "height": 1285,
+        "bytes": 70306
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/3-1084w.webp",
+        "width": 1084,
+        "height": 1451,
+        "bytes": 84010
+      }
+    ],
+    "sourceSha256": "0389dfea8597b0fb69aef46d69ecf74f45789a0725bbad9013c1fd36f556c5d1",
+    "originalBytes": 2099291,
+    "version": 1
+  },
+  "fotos/inaudi/4.png": {
+    "src": "/fotos/optimizadas/inaudi/4-1084w.webp",
+    "width": 1084,
+    "height": 1451,
+    "bytes": 52614,
+    "srcset": "/fotos/optimizadas/inaudi/4-480w.webp 480w, /fotos/optimizadas/inaudi/4-960w.webp 960w, /fotos/optimizadas/inaudi/4-1084w.webp 1084w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/inaudi/4-480w.webp",
+        "width": 480,
+        "height": 643,
+        "bytes": 16924
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/4-960w.webp",
+        "width": 960,
+        "height": 1285,
+        "bytes": 44602
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/4-1084w.webp",
+        "width": 1084,
+        "height": 1451,
+        "bytes": 52614
+      }
+    ],
+    "sourceSha256": "ea360347c64b823681446b73545bbb34bb05c4fef837f4dc031a8c95b97f5e65",
+    "originalBytes": 1785049,
+    "version": 1
+  },
+  "fotos/inaudi/5.png": {
+    "src": "/fotos/optimizadas/inaudi/5-1084w.webp",
+    "width": 1084,
+    "height": 1451,
+    "bytes": 78828,
+    "srcset": "/fotos/optimizadas/inaudi/5-480w.webp 480w, /fotos/optimizadas/inaudi/5-960w.webp 960w, /fotos/optimizadas/inaudi/5-1084w.webp 1084w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/inaudi/5-480w.webp",
+        "width": 480,
+        "height": 643,
+        "bytes": 23314
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/5-960w.webp",
+        "width": 960,
+        "height": 1285,
+        "bytes": 67144
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/5-1084w.webp",
+        "width": 1084,
+        "height": 1451,
+        "bytes": 78828
+      }
+    ],
+    "sourceSha256": "a923c4a082f4e95e0970ebdecb398f9036f46be7a0cd8c8c4d91090146914bfc",
+    "originalBytes": 1943457,
+    "version": 1
+  },
+  "fotos/inaudi/6.png": {
+    "src": "/fotos/optimizadas/inaudi/6-1084w.webp",
+    "width": 1084,
+    "height": 1451,
+    "bytes": 35660,
+    "srcset": "/fotos/optimizadas/inaudi/6-480w.webp 480w, /fotos/optimizadas/inaudi/6-960w.webp 960w, /fotos/optimizadas/inaudi/6-1084w.webp 1084w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/inaudi/6-480w.webp",
+        "width": 480,
+        "height": 643,
+        "bytes": 11876
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/6-960w.webp",
+        "width": 960,
+        "height": 1285,
+        "bytes": 30150
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/6-1084w.webp",
+        "width": 1084,
+        "height": 1451,
+        "bytes": 35660
+      }
+    ],
+    "sourceSha256": "41de4a585925a89982f9daeef17ad05f00a7c7e673b44af73361d47d9bb5759a",
+    "originalBytes": 1701519,
+    "version": 1
+  },
+  "fotos/inaudi/7.png": {
+    "src": "/fotos/optimizadas/inaudi/7-1084w.webp",
+    "width": 1084,
+    "height": 1451,
+    "bytes": 68786,
+    "srcset": "/fotos/optimizadas/inaudi/7-480w.webp 480w, /fotos/optimizadas/inaudi/7-960w.webp 960w, /fotos/optimizadas/inaudi/7-1084w.webp 1084w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/inaudi/7-480w.webp",
+        "width": 480,
+        "height": 643,
+        "bytes": 17948
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/7-960w.webp",
+        "width": 960,
+        "height": 1285,
+        "bytes": 58290
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/7-1084w.webp",
+        "width": 1084,
+        "height": 1451,
+        "bytes": 68786
+      }
+    ],
+    "sourceSha256": "7084723ea68921f751ec319e14b9b9e54aa9a366bf6f9b4e26cc75cbbd4bd117",
+    "originalBytes": 1941841,
+    "version": 1
+  },
+  "fotos/inaudi/8.png": {
+    "src": "/fotos/optimizadas/inaudi/8-1084w.webp",
+    "width": 1084,
+    "height": 1451,
+    "bytes": 87716,
+    "srcset": "/fotos/optimizadas/inaudi/8-480w.webp 480w, /fotos/optimizadas/inaudi/8-960w.webp 960w, /fotos/optimizadas/inaudi/8-1084w.webp 1084w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/inaudi/8-480w.webp",
+        "width": 480,
+        "height": 643,
+        "bytes": 24982
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/8-960w.webp",
+        "width": 960,
+        "height": 1285,
+        "bytes": 74332
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/8-1084w.webp",
+        "width": 1084,
+        "height": 1451,
+        "bytes": 87716
+      }
+    ],
+    "sourceSha256": "d580870d6206e44b8f238a1436866c31a24496cd8364fcc808cc0a264608dc79",
+    "originalBytes": 2127041,
+    "version": 1
+  },
+  "fotos/inaudi/9.png": {
+    "src": "/fotos/optimizadas/inaudi/9-1084w.webp",
+    "width": 1084,
+    "height": 1451,
+    "bytes": 92270,
+    "srcset": "/fotos/optimizadas/inaudi/9-480w.webp 480w, /fotos/optimizadas/inaudi/9-960w.webp 960w, /fotos/optimizadas/inaudi/9-1084w.webp 1084w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/inaudi/9-480w.webp",
+        "width": 480,
+        "height": 643,
+        "bytes": 25436
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/9-960w.webp",
+        "width": 960,
+        "height": 1285,
+        "bytes": 77214
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/9-1084w.webp",
+        "width": 1084,
+        "height": 1451,
+        "bytes": 92270
+      }
+    ],
+    "sourceSha256": "c2272f14161f4d7f1f7e618f7a40a42627177b64b4b41b2367b4536505d598c6",
+    "originalBytes": 2150025,
+    "version": 1
+  },
+  "fotos/inaudi/10.png": {
+    "src": "/fotos/optimizadas/inaudi/10-1084w.webp",
+    "width": 1084,
+    "height": 1451,
+    "bytes": 86912,
+    "srcset": "/fotos/optimizadas/inaudi/10-480w.webp 480w, /fotos/optimizadas/inaudi/10-960w.webp 960w, /fotos/optimizadas/inaudi/10-1084w.webp 1084w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/inaudi/10-480w.webp",
+        "width": 480,
+        "height": 643,
+        "bytes": 20234
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/10-960w.webp",
+        "width": 960,
+        "height": 1285,
+        "bytes": 71244
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/10-1084w.webp",
+        "width": 1084,
+        "height": 1451,
+        "bytes": 86912
+      }
+    ],
+    "sourceSha256": "f69fbb97e6a72e6ad322b730b8239a88d9205ac6e0ee93234f108bd87fd6e0dd",
+    "originalBytes": 2130737,
+    "version": 1
+  },
+  "fotos/inaudi/11.png": {
+    "src": "/fotos/optimizadas/inaudi/11-1084w.webp",
+    "width": 1084,
+    "height": 1451,
+    "bytes": 92296,
+    "srcset": "/fotos/optimizadas/inaudi/11-480w.webp 480w, /fotos/optimizadas/inaudi/11-960w.webp 960w, /fotos/optimizadas/inaudi/11-1084w.webp 1084w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/inaudi/11-480w.webp",
+        "width": 480,
+        "height": 643,
+        "bytes": 25774
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/11-960w.webp",
+        "width": 960,
+        "height": 1285,
+        "bytes": 77246
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/11-1084w.webp",
+        "width": 1084,
+        "height": 1451,
+        "bytes": 92296
+      }
+    ],
+    "sourceSha256": "6154a80a9c4178fbfcb31f35813398dc5d6b6833fa8233cdea6e9698580011e0",
+    "originalBytes": 2147676,
+    "version": 1
+  },
+  "fotos/inaudi/12.png": {
+    "src": "/fotos/optimizadas/inaudi/12-1084w.webp",
+    "width": 1084,
+    "height": 1451,
+    "bytes": 79372,
+    "srcset": "/fotos/optimizadas/inaudi/12-480w.webp 480w, /fotos/optimizadas/inaudi/12-960w.webp 960w, /fotos/optimizadas/inaudi/12-1084w.webp 1084w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/inaudi/12-480w.webp",
+        "width": 480,
+        "height": 643,
+        "bytes": 23168
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/12-960w.webp",
+        "width": 960,
+        "height": 1285,
+        "bytes": 66980
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/12-1084w.webp",
+        "width": 1084,
+        "height": 1451,
+        "bytes": 79372
+      }
+    ],
+    "sourceSha256": "506e9e79a86c19c870d2638072c1658bd49eaf8dd3f31aca89e8362f9f571088",
+    "originalBytes": 2085347,
+    "version": 1
+  },
+  "fotos/inaudi/13.png": {
+    "src": "/fotos/optimizadas/inaudi/13-1084w.webp",
+    "width": 1084,
+    "height": 1451,
+    "bytes": 96036,
+    "srcset": "/fotos/optimizadas/inaudi/13-480w.webp 480w, /fotos/optimizadas/inaudi/13-960w.webp 960w, /fotos/optimizadas/inaudi/13-1084w.webp 1084w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/inaudi/13-480w.webp",
+        "width": 480,
+        "height": 643,
+        "bytes": 27418
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/13-960w.webp",
+        "width": 960,
+        "height": 1285,
+        "bytes": 80462
+      },
+      {
+        "src": "/fotos/optimizadas/inaudi/13-1084w.webp",
+        "width": 1084,
+        "height": 1451,
+        "bytes": 96036
+      }
+    ],
+    "sourceSha256": "112501e47016127726ab05f205bd15909f4a9103aab518cdb975573de831e5df",
+    "originalBytes": 2145304,
+    "version": 1
+  },
+  "fotos/kennedy/1.jpg": {
+    "src": "/fotos/optimizadas/kennedy/1-1122w.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 83294,
+    "srcset": "/fotos/optimizadas/kennedy/1-480w.webp 480w, /fotos/optimizadas/kennedy/1-960w.webp 960w, /fotos/optimizadas/kennedy/1-1122w.webp 1122w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/kennedy/1-480w.webp",
+        "width": 480,
+        "height": 600,
+        "bytes": 16248
+      },
+      {
+        "src": "/fotos/optimizadas/kennedy/1-960w.webp",
+        "width": 960,
+        "height": 1200,
+        "bytes": 59792
+      },
+      {
+        "src": "/fotos/optimizadas/kennedy/1-1122w.webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 83294
+      }
+    ],
+    "sourceSha256": "fee71857110e444302f351e4c664d6c7be03935d9fe3a0a95f24335a7c83e4a9",
+    "originalBytes": 158990,
+    "version": 1
+  },
+  "fotos/kennedy/2.jpg": {
+    "src": "/fotos/optimizadas/kennedy/2-1086w.webp",
+    "width": 1086,
+    "height": 1448,
+    "bytes": 54418,
+    "srcset": "/fotos/optimizadas/kennedy/2-480w.webp 480w, /fotos/optimizadas/kennedy/2-960w.webp 960w, /fotos/optimizadas/kennedy/2-1086w.webp 1086w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/kennedy/2-480w.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 13152
+      },
+      {
+        "src": "/fotos/optimizadas/kennedy/2-960w.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 41350
+      },
+      {
+        "src": "/fotos/optimizadas/kennedy/2-1086w.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 54418
+      }
+    ],
+    "sourceSha256": "fc24584c74314f361f4d37c2d29e440e67de303e57a8f4240f5ca1e882f0dc00",
+    "originalBytes": 123937,
+    "version": 1
+  },
+  "fotos/kennedy/3.jpg": {
+    "src": "/fotos/optimizadas/kennedy/3-1086w.webp",
+    "width": 1086,
+    "height": 1448,
+    "bytes": 176466,
+    "srcset": "/fotos/optimizadas/kennedy/3-480w.webp 480w, /fotos/optimizadas/kennedy/3-960w.webp 960w, /fotos/optimizadas/kennedy/3-1086w.webp 1086w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/kennedy/3-480w.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 37522
+      },
+      {
+        "src": "/fotos/optimizadas/kennedy/3-960w.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 137854
+      },
+      {
+        "src": "/fotos/optimizadas/kennedy/3-1086w.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 176466
+      }
+    ],
+    "sourceSha256": "552cc33b0f90d5417dacbfc51feba8c1043a2befd97bacf9cf1f6f75c27e2c09",
+    "originalBytes": 266448,
+    "version": 1
+  },
+  "fotos/kennedy/4.jpg": {
+    "src": "/fotos/optimizadas/kennedy/4-1122w.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 145244,
+    "srcset": "/fotos/optimizadas/kennedy/4-480w.webp 480w, /fotos/optimizadas/kennedy/4-960w.webp 960w, /fotos/optimizadas/kennedy/4-1122w.webp 1122w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/kennedy/4-480w.webp",
+        "width": 480,
+        "height": 600,
+        "bytes": 32584
+      },
+      {
+        "src": "/fotos/optimizadas/kennedy/4-960w.webp",
+        "width": 960,
+        "height": 1200,
+        "bytes": 113096
+      },
+      {
+        "src": "/fotos/optimizadas/kennedy/4-1122w.webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 145244
+      }
+    ],
+    "sourceSha256": "6718fc0e910a5ea9822ac44294e2ecdafa78aabff8933c76f316ad481d7e0bdd",
+    "originalBytes": 231044,
+    "version": 1
+  },
+  "fotos/kennedy/5.jpg": {
+    "src": "/fotos/optimizadas/kennedy/5-1086w.webp",
+    "width": 1086,
+    "height": 1448,
+    "bytes": 181740,
+    "srcset": "/fotos/optimizadas/kennedy/5-480w.webp 480w, /fotos/optimizadas/kennedy/5-960w.webp 960w, /fotos/optimizadas/kennedy/5-1086w.webp 1086w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/kennedy/5-480w.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 36558
+      },
+      {
+        "src": "/fotos/optimizadas/kennedy/5-960w.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 147424
+      },
+      {
+        "src": "/fotos/optimizadas/kennedy/5-1086w.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 181740
+      }
+    ],
+    "sourceSha256": "2e23cbaccb9d78be0eee3ade67c2d2dbff5104f5f1e40529f1fb14c56cf78940",
+    "originalBytes": 267020,
+    "version": 1
+  },
+  "fotos/kennedy/9.jpg": {
+    "src": "/fotos/optimizadas/kennedy/9-1086w.webp",
+    "width": 1086,
+    "height": 1448,
+    "bytes": 135142,
+    "srcset": "/fotos/optimizadas/kennedy/9-480w.webp 480w, /fotos/optimizadas/kennedy/9-960w.webp 960w, /fotos/optimizadas/kennedy/9-1086w.webp 1086w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/kennedy/9-480w.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 30930
+      },
+      {
+        "src": "/fotos/optimizadas/kennedy/9-960w.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 105592
+      },
+      {
+        "src": "/fotos/optimizadas/kennedy/9-1086w.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 135142
+      }
+    ],
+    "sourceSha256": "832d8538c79a50bbbb45ee352a6e2a6dcd90e3a585d1179021d9055e62d84a3c",
+    "originalBytes": 229247,
+    "version": 1
+  },
+  "fotos/kennedy/6.jpg": {
+    "src": "/fotos/optimizadas/kennedy/6-1086w.webp",
+    "width": 1086,
+    "height": 1448,
+    "bytes": 52246,
+    "srcset": "/fotos/optimizadas/kennedy/6-480w.webp 480w, /fotos/optimizadas/kennedy/6-960w.webp 960w, /fotos/optimizadas/kennedy/6-1086w.webp 1086w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/kennedy/6-480w.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 12568
+      },
+      {
+        "src": "/fotos/optimizadas/kennedy/6-960w.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 40100
+      },
+      {
+        "src": "/fotos/optimizadas/kennedy/6-1086w.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 52246
+      }
+    ],
+    "sourceSha256": "000a747d245439b2fcbccf9aa766415d925c05665fdf4ee4cb26b654a21df4c2",
+    "originalBytes": 127080,
+    "version": 1
+  },
+  "fotos/kennedy/7.jpg": {
+    "src": "/fotos/optimizadas/kennedy/7-1086w.webp",
+    "width": 1086,
+    "height": 1448,
+    "bytes": 50020,
+    "srcset": "/fotos/optimizadas/kennedy/7-480w.webp 480w, /fotos/optimizadas/kennedy/7-960w.webp 960w, /fotos/optimizadas/kennedy/7-1086w.webp 1086w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/kennedy/7-480w.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 14660
+      },
+      {
+        "src": "/fotos/optimizadas/kennedy/7-960w.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 40710
+      },
+      {
+        "src": "/fotos/optimizadas/kennedy/7-1086w.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 50020
+      }
+    ],
+    "sourceSha256": "22d512a682a9b180a545f6bd67339174b5e18748b43881af32eb78dec027f4ee",
+    "originalBytes": 120042,
+    "version": 1
+  },
+  "fotos/kennedy/8.jpg": {
+    "src": "/fotos/optimizadas/kennedy/8-1086w.webp",
+    "width": 1086,
+    "height": 1448,
+    "bytes": 65058,
+    "srcset": "/fotos/optimizadas/kennedy/8-480w.webp 480w, /fotos/optimizadas/kennedy/8-960w.webp 960w, /fotos/optimizadas/kennedy/8-1086w.webp 1086w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/kennedy/8-480w.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 17422
+      },
+      {
+        "src": "/fotos/optimizadas/kennedy/8-960w.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 50564
+      },
+      {
+        "src": "/fotos/optimizadas/kennedy/8-1086w.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 65058
+      }
+    ],
+    "sourceSha256": "52f9ceb386b76ed3bab86395203785bd1a2d3e36e69026d53fdbcabcd557fc46",
+    "originalBytes": 145196,
+    "version": 1
+  },
+  "fotos/velez-sarsfield/1.jpg": {
+    "src": "/fotos/optimizadas/velez-sarsfield/1-1122w.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 168578,
+    "srcset": "/fotos/optimizadas/velez-sarsfield/1-480w.webp 480w, /fotos/optimizadas/velez-sarsfield/1-960w.webp 960w, /fotos/optimizadas/velez-sarsfield/1-1122w.webp 1122w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/velez-sarsfield/1-480w.webp",
+        "width": 480,
+        "height": 600,
+        "bytes": 37736
+      },
+      {
+        "src": "/fotos/optimizadas/velez-sarsfield/1-960w.webp",
+        "width": 960,
+        "height": 1200,
+        "bytes": 127736
+      },
+      {
+        "src": "/fotos/optimizadas/velez-sarsfield/1-1122w.webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 168578
+      }
+    ],
+    "sourceSha256": "31ed8b82d1e2a3d45e453e94db5fc505cf31adaf996b90c4a159f4a94d463609",
+    "originalBytes": 266518,
+    "version": 1
+  },
+  "fotos/velez-sarsfield/2.jpg": {
+    "src": "/fotos/optimizadas/velez-sarsfield/2-1122w.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 137122,
+    "srcset": "/fotos/optimizadas/velez-sarsfield/2-480w.webp 480w, /fotos/optimizadas/velez-sarsfield/2-960w.webp 960w, /fotos/optimizadas/velez-sarsfield/2-1122w.webp 1122w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/velez-sarsfield/2-480w.webp",
+        "width": 480,
+        "height": 600,
+        "bytes": 31460
+      },
+      {
+        "src": "/fotos/optimizadas/velez-sarsfield/2-960w.webp",
+        "width": 960,
+        "height": 1200,
+        "bytes": 102220
+      },
+      {
+        "src": "/fotos/optimizadas/velez-sarsfield/2-1122w.webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 137122
+      }
+    ],
+    "sourceSha256": "959be2b5296908e1e153f078fde8ac22751a47be65ef90ec23a21c184f29bf1a",
+    "originalBytes": 228987,
+    "version": 1
+  },
+  "fotos/velez-sarsfield/3.jpg": {
+    "src": "/fotos/optimizadas/velez-sarsfield/3-1086w.webp",
+    "width": 1086,
+    "height": 1448,
+    "bytes": 136884,
+    "srcset": "/fotos/optimizadas/velez-sarsfield/3-480w.webp 480w, /fotos/optimizadas/velez-sarsfield/3-960w.webp 960w, /fotos/optimizadas/velez-sarsfield/3-1086w.webp 1086w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/velez-sarsfield/3-480w.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 34176
+      },
+      {
+        "src": "/fotos/optimizadas/velez-sarsfield/3-960w.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 109956
+      },
+      {
+        "src": "/fotos/optimizadas/velez-sarsfield/3-1086w.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 136884
+      }
+    ],
+    "sourceSha256": "02c55d98a74948afe1f65877a6f3d170cd816a53cde1b6191d9b450a3cc1c47f",
+    "originalBytes": 235289,
+    "version": 1
+  },
+  "fotos/velez-sarsfield/4.jpg": {
+    "src": "/fotos/optimizadas/velez-sarsfield/4-1086w.webp",
+    "width": 1086,
+    "height": 1448,
+    "bytes": 143684,
+    "srcset": "/fotos/optimizadas/velez-sarsfield/4-480w.webp 480w, /fotos/optimizadas/velez-sarsfield/4-960w.webp 960w, /fotos/optimizadas/velez-sarsfield/4-1086w.webp 1086w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/velez-sarsfield/4-480w.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 37768
+      },
+      {
+        "src": "/fotos/optimizadas/velez-sarsfield/4-960w.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 117222
+      },
+      {
+        "src": "/fotos/optimizadas/velez-sarsfield/4-1086w.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 143684
+      }
+    ],
+    "sourceSha256": "80c73f641b90fa3eb0ccbac283f646cacc666e494b5be231977bf06da377d55e",
+    "originalBytes": 244431,
+    "version": 1
+  },
+  "fotos/velez-sarsfield/5.jpg": {
+    "src": "/fotos/optimizadas/velez-sarsfield/5-1122w.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 137310,
+    "srcset": "/fotos/optimizadas/velez-sarsfield/5-480w.webp 480w, /fotos/optimizadas/velez-sarsfield/5-960w.webp 960w, /fotos/optimizadas/velez-sarsfield/5-1122w.webp 1122w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/velez-sarsfield/5-480w.webp",
+        "width": 480,
+        "height": 600,
+        "bytes": 28378
+      },
+      {
+        "src": "/fotos/optimizadas/velez-sarsfield/5-960w.webp",
+        "width": 960,
+        "height": 1200,
+        "bytes": 102516
+      },
+      {
+        "src": "/fotos/optimizadas/velez-sarsfield/5-1122w.webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 137310
+      }
+    ],
+    "sourceSha256": "b573a42e030f6f380a835df61db9c02e663d79ab92813bbf5f148c4d75c29fdb",
+    "originalBytes": 231243,
+    "version": 1
+  },
+  "fotos/velez-sarsfield/6.jpg": {
+    "src": "/fotos/optimizadas/velez-sarsfield/6-1122w.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 133964,
+    "srcset": "/fotos/optimizadas/velez-sarsfield/6-480w.webp 480w, /fotos/optimizadas/velez-sarsfield/6-960w.webp 960w, /fotos/optimizadas/velez-sarsfield/6-1122w.webp 1122w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/velez-sarsfield/6-480w.webp",
+        "width": 480,
+        "height": 600,
+        "bytes": 29234
+      },
+      {
+        "src": "/fotos/optimizadas/velez-sarsfield/6-960w.webp",
+        "width": 960,
+        "height": 1200,
+        "bytes": 101598
+      },
+      {
+        "src": "/fotos/optimizadas/velez-sarsfield/6-1122w.webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 133964
+      }
+    ],
+    "sourceSha256": "d13f35fd28fcc61c92bc9092097115eac34cee7f65256bd4d667d513d8b0117b",
+    "originalBytes": 223319,
+    "version": 1
+  },
+  "fotos/balcones-vieytes/5.jpg": {
+    "src": "/fotos/optimizadas/balcones-vieytes/5-1122w.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 39918,
+    "srcset": "/fotos/optimizadas/balcones-vieytes/5-480w.webp 480w, /fotos/optimizadas/balcones-vieytes/5-960w.webp 960w, /fotos/optimizadas/balcones-vieytes/5-1122w.webp 1122w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/5-480w.webp",
+        "width": 480,
+        "height": 600,
+        "bytes": 9558
+      },
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/5-960w.webp",
+        "width": 960,
+        "height": 1200,
+        "bytes": 29800
+      },
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/5-1122w.webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 39918
+      }
+    ],
+    "sourceSha256": "621ca3dada4e41a5487ebeb33273b24f7fbc3faf0f725d5266a3b4b6c0f81efa",
+    "originalBytes": 110756,
+    "version": 1
+  },
+  "fotos/balcones-vieytes/4.jpg": {
+    "src": "/fotos/optimizadas/balcones-vieytes/4-1086w.webp",
+    "width": 1086,
+    "height": 1448,
+    "bytes": 95344,
+    "srcset": "/fotos/optimizadas/balcones-vieytes/4-480w.webp 480w, /fotos/optimizadas/balcones-vieytes/4-960w.webp 960w, /fotos/optimizadas/balcones-vieytes/4-1086w.webp 1086w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/4-480w.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 22424
+      },
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/4-960w.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 76818
+      },
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/4-1086w.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 95344
+      }
+    ],
+    "sourceSha256": "4676aa8afe1a5418dc0e14672c612fcaccc399bf02077750a980dc5c347817e8",
+    "originalBytes": 169641,
+    "version": 1
+  },
+  "fotos/balcones-vieytes/7.jpg": {
+    "src": "/fotos/optimizadas/balcones-vieytes/7-1122w.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 30298,
+    "srcset": "/fotos/optimizadas/balcones-vieytes/7-480w.webp 480w, /fotos/optimizadas/balcones-vieytes/7-960w.webp 960w, /fotos/optimizadas/balcones-vieytes/7-1122w.webp 1122w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/7-480w.webp",
+        "width": 480,
+        "height": 600,
+        "bytes": 8160
+      },
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/7-960w.webp",
+        "width": 960,
+        "height": 1200,
+        "bytes": 23064
+      },
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/7-1122w.webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 30298
+      }
+    ],
+    "sourceSha256": "ce316aeecc3f053ca84a4434cd96a13938ee1534f117334faa6f815ccba77bf5",
+    "originalBytes": 89927,
+    "version": 1
+  },
+  "fotos/balcones-vieytes/8.jpg": {
+    "src": "/fotos/optimizadas/balcones-vieytes/8-1122w.webp",
+    "width": 1122,
+    "height": 1402,
+    "bytes": 40230,
+    "srcset": "/fotos/optimizadas/balcones-vieytes/8-480w.webp 480w, /fotos/optimizadas/balcones-vieytes/8-960w.webp 960w, /fotos/optimizadas/balcones-vieytes/8-1122w.webp 1122w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/8-480w.webp",
+        "width": 480,
+        "height": 600,
+        "bytes": 10366
+      },
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/8-960w.webp",
+        "width": 960,
+        "height": 1200,
+        "bytes": 30422
+      },
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/8-1122w.webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 40230
+      }
+    ],
+    "sourceSha256": "3932bf6ebcbca6398a24f5538d20d08dacaf4560bb57b0cf7959062626ddf3e1",
+    "originalBytes": 104713,
+    "version": 1
+  },
+  "fotos/balcones-vieytes/3.jpg": {
+    "src": "/fotos/optimizadas/balcones-vieytes/3-1086w.webp",
+    "width": 1086,
+    "height": 1448,
+    "bytes": 76452,
+    "srcset": "/fotos/optimizadas/balcones-vieytes/3-480w.webp 480w, /fotos/optimizadas/balcones-vieytes/3-960w.webp 960w, /fotos/optimizadas/balcones-vieytes/3-1086w.webp 1086w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/3-480w.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 16872
+      },
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/3-960w.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 59280
+      },
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/3-1086w.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 76452
+      }
+    ],
+    "sourceSha256": "4b5352ffd0a17d08f0452389c832d03db8cfe6bd6d2b0e5ab9530a80526a4388",
+    "originalBytes": 161518,
+    "version": 1
+  },
+  "fotos/balcones-vieytes/1.jpg": {
+    "src": "/fotos/optimizadas/balcones-vieytes/1-1086w.webp",
+    "width": 1086,
+    "height": 1448,
+    "bytes": 34362,
+    "srcset": "/fotos/optimizadas/balcones-vieytes/1-480w.webp 480w, /fotos/optimizadas/balcones-vieytes/1-960w.webp 960w, /fotos/optimizadas/balcones-vieytes/1-1086w.webp 1086w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/1-480w.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 9866
+      },
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/1-960w.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 28142
+      },
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/1-1086w.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 34362
+      }
+    ],
+    "sourceSha256": "e79773ada7c9fa6cc5abba98854bcb2365797d1c239a19ee4802e588c7813f2a",
+    "originalBytes": 93249,
+    "version": 1
+  },
+  "fotos/balcones-vieytes/2.jpg": {
+    "src": "/fotos/optimizadas/balcones-vieytes/2-1086w.webp",
+    "width": 1086,
+    "height": 1448,
+    "bytes": 52752,
+    "srcset": "/fotos/optimizadas/balcones-vieytes/2-480w.webp 480w, /fotos/optimizadas/balcones-vieytes/2-960w.webp 960w, /fotos/optimizadas/balcones-vieytes/2-1086w.webp 1086w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/2-480w.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 13818
+      },
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/2-960w.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 42440
+      },
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/2-1086w.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 52752
+      }
+    ],
+    "sourceSha256": "0468d714ced6e10c94568c7f60c4580144efcb647e72360a523795b56ad627d8",
+    "originalBytes": 127724,
+    "version": 1
+  },
+  "fotos/balcones-vieytes/6.jpg": {
+    "src": "/fotos/optimizadas/balcones-vieytes/6-1086w.webp",
+    "width": 1086,
+    "height": 1448,
+    "bytes": 99164,
+    "srcset": "/fotos/optimizadas/balcones-vieytes/6-480w.webp 480w, /fotos/optimizadas/balcones-vieytes/6-960w.webp 960w, /fotos/optimizadas/balcones-vieytes/6-1086w.webp 1086w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/6-480w.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 23690
+      },
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/6-960w.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 78614
+      },
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/6-1086w.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 99164
+      }
+    ],
+    "sourceSha256": "423c349d2b752123c0b740c064927125cefecea28db7139138f38a756784cef2",
+    "originalBytes": 187756,
+    "version": 1
+  },
+  "fotos/balcones-vieytes/10.jpg": {
+    "src": "/fotos/optimizadas/balcones-vieytes/10-960w.webp",
+    "width": 960,
+    "height": 1280,
+    "bytes": 163434,
+    "srcset": "/fotos/optimizadas/balcones-vieytes/10-480w.webp 480w, /fotos/optimizadas/balcones-vieytes/10-960w.webp 960w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/10-480w.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 50952
+      },
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/10-960w.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 163434
+      }
+    ],
+    "sourceSha256": "137f4aac46a838aa62febb18422e107fbe1d81a1362bb720959a30b4fed9cebe",
+    "originalBytes": 161144,
+    "version": 1
+  },
+  "fotos/balcones-vieytes/9.jpg": {
+    "src": "/fotos/optimizadas/balcones-vieytes/9-960w.webp",
+    "width": 960,
+    "height": 1280,
+    "bytes": 163284,
+    "srcset": "/fotos/optimizadas/balcones-vieytes/9-480w.webp 480w, /fotos/optimizadas/balcones-vieytes/9-960w.webp 960w",
+    "variants": [
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/9-480w.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 53746
+      },
+      {
+        "src": "/fotos/optimizadas/balcones-vieytes/9-960w.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 163284
+      }
+    ],
+    "sourceSha256": "ce387612675525474456c3f969a0905431c988bb0f10d0058738449f8e6b605f",
+    "originalBytes": 166471,
+    "version": 1
+  }
+}
