@@ -10,6 +10,9 @@ function imagen(foto) {
   img.src = foto.src;
   img.alt = foto.alt;
   img.loading = "lazy";
+  img.decoding = "async";
+  if (foto.width && foto.height) { img.width = foto.width; img.height = foto.height; }
+  if (foto.srcset) { img.srcset = foto.srcset; img.sizes = "(max-width:900px) 100vw, 900px"; }
   img.draggable = false;
   return img;
 }
@@ -40,8 +43,11 @@ function galeriaPropiedad(fotos) {
   estado.setAttribute("aria-atomic", "true");
   function mostrar(nuevoIndice) {
     indice = (nuevoIndice + fotos.length) % fotos.length;
-    foto.src = fotos[indice].src;
-    foto.alt = fotos[indice].alt;
+    const actual = fotos[indice];
+    foto.srcset = actual.srcset || "";
+    if (actual.width && actual.height) { foto.width = actual.width; foto.height = actual.height; }
+    foto.src = actual.src;
+    foto.alt = actual.alt;
     estado.textContent = (indice + 1) + " / " + fotos.length;
   }
   mostrar(0);

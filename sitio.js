@@ -24,7 +24,11 @@ function tarjeta(propiedad) {
     elemento("p", propiedad.precio, "price"),
     enlace
   );
-  if (propiedad.fotos.length) article.append(imagen(propiedad.fotos[0]));
+  if (propiedad.fotos.length) {
+    const portada = imagen(propiedad.fotos[0]);
+    portada.sizes = "(max-width:480px) 100vw, (max-width:760px) 50vw, 430px";
+    article.append(portada);
+  }
   article.append(cuerpo);
   return article;
 }

@@ -1,26 +1,59 @@
-name: Verificar indexación
+name: Generar y verificar sitio
 on:
   push:
-    branches: [main]
+    branches: [main, codex/seo-expansion]
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
+  pages: write
 concurrency:
   group: seo-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   seo:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - name: Comprobar HTML generado
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Preparar conversión WebP
+        run: python -m pip install 'Pillow>=11,<13'
+      - name: Optimizar fotos y generar páginas
         run: |
+          python scripts/optimize-images.py
           node scripts/build-seo.mjs
           node scripts/check-seo.mjs
+      - name: Comprobar generación reproducible
+        run: |
+          git add -- index.html catalogo-publico.js robots.txt sitemap.xml scripts/images.json scripts/seo-pages.json propiedades venta alquiler tasaciones administracion-de-alquileres administracion-de-consorcios fotos/optimizadas
+          node scripts/build-seo.mjs
           git diff --exit-code
-      - name: Revisar respuestas públicas tras la publicación de Pages
+      - name: Guardar páginas e imágenes generadas
+        id: generated
+        run: |
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Generar HTML SEO y fotos WebP"
+            git push origin HEAD:"$GITHUB_REF_NAME"
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+          echo "GENERATED_COMMIT=$(git rev-parse HEAD)"
+      - name: Solicitar publicación de Pages
+        if: github.ref_name == 'main' && steps.generated.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - name: Revisar sitio publicado
+        if: github.ref_name == 'main'
         run: node scripts/check-live.mjs

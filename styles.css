@@ -6,7 +6,7 @@
 html { scroll-behavior:smooth; }
 body { margin:0; color:var(--blue); background:var(--paper); font:400 1rem/1.6 var(--sans); }
 [id] { scroll-margin-top:1rem; }
-img { display:block; width:100%; }
+img { display:block; width:100%; height:auto; }
 a { color:inherit; text-underline-offset:.23em; }
 button,select { font:inherit; }
 button,select { cursor:pointer; }
@@ -132,3 +132,12 @@ dialog::backdrop { background:#0a1f3dbb; }
 .property-detail h2 { font-size:1.75rem; margin-top:1.5rem; }
 .gallery img, .card img, .hero-image img { -webkit-touch-callout:none; -webkit-user-select:none; user-select:none; -webkit-user-drag:none; }
 
+
+.zone-directory { width:min(100% - 3rem,1300px); margin:2rem auto; }
+.zone-directory h2 { font-size:1.75rem; }
+.zone-directory nav { display:flex; flex-wrap:wrap; gap:.5rem 1.25rem; }
+.zone-directory nav a { min-height:36px; display:inline-flex; align-items:center; font-size:1rem; text-decoration:underline; }
+.property-page .zone-directory { width:100%; margin-top:2.5rem; }
+.property-page > h1 { font-size:clamp(2rem,4vw,3.2rem); }
+.breadcrumbs { display:flex; flex-wrap:wrap; gap:.4rem .65rem; margin-bottom:1.5rem; font-size:.9rem; }
+.breadcrumbs a { font-size:inherit; }
