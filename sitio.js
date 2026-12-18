@@ -40,10 +40,10 @@ function mostrarCatalogo() {
   contador.textContent = resultados.length === 1 ? "1 propiedad" : resultados.length + " propiedades";
   tarjetas.replaceChildren(...resultados.map(tarjeta));
   if (!resultados.length) {
-    const consulta = elemento("a", "Contanos qué estás buscando");
+    const consulta = elemento("a", "Recibir opciones por WhatsApp");
     consulta.href = whatsapp("Hola, estoy buscando una propiedad en Córdoba.");
     const vacio = elemento("div");
-    vacio.append(elemento("p", "Todavía no publicamos propiedades con esos filtros. También podemos buscar opciones a través de La Colmena. Contanos por WhatsApp qué necesitás y te ayudamos a encontrar tu propiedad."), consulta);
+    vacio.append(elemento("p", "No todas las propiedades que podemos ofrecerte están publicadas acá. También trabajamos con inmobiliarias asociadas. Contanos qué buscás y tu presupuesto: te acercamos opciones por WhatsApp."), consulta);
     tarjetas.append(vacio);
   }
 }

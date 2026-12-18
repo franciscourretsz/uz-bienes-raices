@@ -21,7 +21,7 @@ async function verify(){
   assert.ok(r.html.includes('rel="canonical" href="'+url+'"'));assert.match(r.html,/<h1(?:\s[^>]*)?>[\s\S]+?<\/h1>/);
   assert.ok(r.html.includes('property="og:image"'));
   const schema=JSON.parse(r.html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);assert.ok(schema['@type']);
-  if(schema['@type']==='CollectionPage' && schema.mainEntity.numberOfItems===0) assert.ok(r.html.includes('La Colmena') && r.html.includes('Todavía no publicamos propiedades'),'Mensaje de búsqueda de opciones pendiente de publicación: '+url);
+  if(schema['@type']==='CollectionPage' && schema.mainEntity.numberOfItems===0) assert.ok(r.html.includes('inmobiliarias asociadas') && r.html.includes('Recibir opciones por WhatsApp') && !r.html.includes('La Colmena'),'Mensaje de búsqueda de opciones pendiente de publicación: '+url);
   const bot=await request(url,'Googlebot');assert.doesNotMatch(bot.html,/<meta\b[^>]*(?:noindex|content=["']none["'])/i);
   if(url===origin+'/')assert.ok(r.html.includes('data-property-id='));
   console.log('HTTP_HTML_OK '+url);
