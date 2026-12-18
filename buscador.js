@@ -113,7 +113,7 @@ buscador.addEventListener("submit", evento => {
   const total = resultados.length;
   estadoGuiado.textContent = total
     ? total + (total === 1 ? " propiedad coincide" : " propiedades coinciden") + " con tus requisitos."
-    : "Por ahora no tenemos propiedades publicadas con lo que buscás. Probá con otros filtros o mandanos tu búsqueda por WhatsApp.";
+    : "Todavía no publicamos propiedades que coincidan con tu búsqueda. También podemos buscar opciones a través de La Colmena. Mandanos tu búsqueda por WhatsApp y te ayudamos a encontrar tu propiedad.";
   tarjetasGuiadas.replaceChildren(...resultados.map(resultado => {
     const ficha = tarjeta(resultado.propiedad);
     const cuerpo = ficha.querySelector(".card-body");

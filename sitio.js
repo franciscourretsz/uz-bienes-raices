@@ -43,7 +43,7 @@ function mostrarCatalogo() {
     const consulta = elemento("a", "Contanos qué estás buscando");
     consulta.href = whatsapp("Hola, estoy buscando una propiedad en Córdoba.");
     const vacio = elemento("div");
-    vacio.append(elemento("p", "Por ahora no tenemos propiedades publicadas con esos filtros."), consulta);
+    vacio.append(elemento("p", "Todavía no publicamos propiedades con esos filtros. También podemos buscar opciones a través de La Colmena. Contanos por WhatsApp qué necesitás y te ayudamos a encontrar tu propiedad."), consulta);
     tarjetas.append(vacio);
   }
 }

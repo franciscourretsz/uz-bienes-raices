@@ -58,7 +58,7 @@ for(const zone of zones)for(const operation of ['venta','alquiler']){
  const file=operation+'/'+slug(zone)+'/index.html';assert.ok(paths.includes(file));
  const html=await read(file);const schema=JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
  const matching=properties.filter(p=>p.operacion.toLowerCase()===operation&&p.barrio===zone);assert.equal(schema.mainEntity.numberOfItems,matching.length);
- if(!matching.length)assert.ok(html.includes('Por ahora no tenemos propiedades publicadas'));
+ if(!matching.length)assert.ok(html.includes('Todavía no publicamos propiedades') && html.includes('La Colmena'));
 }
 const robots=await read('robots.txt');assert.match(robots,/User-agent: \*\nAllow: \/\n/);
 assert.match(robots,/Sitemap: https:\/\/uzbienesraices.com\/sitemap.xml/);assert.doesNotMatch(robots,/^Disallow:\s*\//mi);
